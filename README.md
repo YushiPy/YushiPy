@@ -17,9 +17,9 @@
 
 I like turning mathematical ideas into working software, from geometric solvers and interactive visualizations to multiplayer games and AI-assisted tools.
 
-- 🔬 Researching the **Touring Polygons Problem** at IME-USP, with FAPESP support.
-- 📐 Built an exact C++ solver that was **112× faster on average** than the reference solver on the 558 benchmark instances from [Fekete et al. (2026)](https://doi.org/10.4230/LIPIcs.SoCG.2026.46).
-- 🎓 Presented my research at **SIICUSP 33 and 34**. [Explore the interactive presentation →](https://yushipy.github.io/TouringPolygons/apps/siicusp34/)
+- 🔬 Undergraduate research at IME-USP with a FAPESP scholarship, advised by Prof. Ernesto G. Birgin: the shortest route that visits a set of regions, a version of the **Traveling Salesman Problem** used in drone routing and last-mile delivery.
+- 📐 Built an exact C++ solver that exploits the geometry of the problem, with no commercial optimizer. On all 558 benchmark instances of the state of the art, [Fekete et al. (2026)](https://doi.org/10.4230/LIPIcs.SoCG.2026.46), it solved every one and was faster on all of them, **215× faster on average**.
+- 🎓 Presented at **SIICUSP 33** (2025) and at both stages of **SIICUSP 34**, where it was selected for the **international stage** (about 10% of IME's projects advance). Interactive pages: [international stage (EN)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/en/) · [first stage (PT)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/)
 - 🧑‍🏫 Former **Nonlinear Optimization** teaching assistant; **102 hours** of volunteer mathematics tutoring.
 - 📍 São Paulo, Brazil.
 
@@ -62,7 +62,7 @@ I like turning mathematical ideas into working software, from geometric solvers 
   <a href="https://github.com/lucas-santt/coup-online"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=lucas-santt&amp;repo=coup-online&amp;card_width=400&amp;description_lines_count=2&amp;disable_animations=true&amp;theme=github_dark&amp;border_color=30363d" /><img width="48%" alt="Coup Online repository" src="https://github-stats-extended.vercel.app/api/pin/?username=lucas-santt&amp;repo=coup-online&amp;card_width=400&amp;description_lines_count=2&amp;disable_animations=true" /></picture></a>
 </p>
 
-- **TouringPolygons:** geometric optimization solvers and interactive research tools.
+- **TouringPolygons:** an exact solver for routes that visit polygonal regions, 215× faster on average than the state of the art, plus the interactive SIICUSP 34 pages.
 - **SERIEMA:** rainfall-driven quantitative research; our team placed in the **top 5%** of Quant AI Itaú Asset 2026.
 - **Morad.IA:** a WhatsApp concierge prototype; my contributions focused on **RAG, ChromaDB, and Gemini document extraction**.
 - **Coup Online:** a multiplayer browser game; I built most of the frontend/backend integration and the player-interaction engine.
