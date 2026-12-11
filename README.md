@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Gabriel 👋</h1>
 
 <p align="center">
-  <strong>Computer Science @ IME-USP · FAPESP undergraduate researcher</strong><br />
+  <strong>Data Scientist @ BBC Digital · Computer Science @ IME-USP</strong><br />
   Algorithms · Computational Geometry · Mathematical Optimization
 </p>
 
@@ -17,7 +17,8 @@
 
 I like turning mathematical ideas into working software, from geometric solvers and interactive visualizations to multiplayer games and AI-assisted tools.
 
-- 🔬 Undergraduate research at IME-USP with a FAPESP scholarship, advised by Prof. Ernesto G. Birgin: the shortest route that visits a set of regions, a version of the **Traveling Salesman Problem** used in drone routing and last-mile delivery.
+- 💼 **Data Scientist at BBC Digital** (SIMPAR group), working on credit risk modeling.
+- 🔬 Undergraduate research at IME-USP, advised by Prof. Ernesto G. Birgin (FAPESP scholarship, Apr–Dec 2026): the shortest route that visits a set of regions, a version of the **Traveling Salesman Problem** used in drone routing and last-mile delivery.
 - 📐 Built an exact C++ solver that exploits the geometry of the problem, with no commercial optimizer. On all 558 benchmark instances of the state of the art, [Fekete et al. (2026)](https://doi.org/10.4230/LIPIcs.SoCG.2026.46), it solved every one and was faster on all of them, **215× faster on average**.
 - 🎓 Presented at **SIICUSP 33** (2025) and at both stages of **SIICUSP 34**, where it was selected for the **international stage** (about 10% of IME's projects advance). Interactive pages: [international stage (EN)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/en/) · [first stage (PT)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/)
 - 🧑‍🏫 Former **Nonlinear Optimization** teaching assistant; **102 hours** of volunteer mathematics tutoring.
