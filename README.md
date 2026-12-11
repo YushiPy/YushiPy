@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://yushipy.github.io/PersonalPage/"><img alt="Website" src="https://img.shields.io/badge/Website-181717?style=flat-square&amp;logo=githubpages&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/gabriel-ushijima-389332358/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/gabriel-freire-ushijima-389332358/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a>
   <a href="mailto:gabrielushijima@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://github.com/YushiPy/YushiPy/blob/main/cv/gabriel_ushijima_cv_en.pdf"><img alt="CV in English" src="https://img.shields.io/badge/CV-English-00599C?style=flat-square" /></a>
   <a href="https://github.com/YushiPy/YushiPy/blob/main/cv/gabriel_ushijima_cv_pt.pdf"><img alt="CV em português" src="https://img.shields.io/badge/CV-Portugu%C3%AAs-009B77?style=flat-square" /></a>
