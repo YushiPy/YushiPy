@@ -20,7 +20,7 @@ I like turning mathematical ideas into working software, from geometric solvers 
 - 💼 **Data Scientist at Banco BBC** (SIMPAR group), working on credit risk modeling.
 - 🔬 Undergraduate research at IME-USP, advised by Prof. Ernesto G. Birgin (FAPESP scholarship, Apr–Dec 2026): the shortest route that visits a set of regions, a version of the **Traveling Salesman Problem** used in drone routing and last-mile delivery.
 - 📐 Built an exact C++ solver that exploits the geometry of the problem, with no commercial optimizer. On all 558 benchmark instances of the state of the art, [Fekete et al. (2026)](https://doi.org/10.4230/LIPIcs.SoCG.2026.46), it solved every one and was faster on all of them, **215× faster on average**.
-- 🎓 Presented at **SIICUSP 33** (2025) and at both stages of **SIICUSP 34**, where it was selected for the **international stage** (about 10% of IME's projects advance). Interactive pages: [international stage (EN)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/en/) · [first stage (PT)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/)
+- 🎓 Presented at **SIICUSP 33** (2025) and at both stages of **SIICUSP 34**, receiving an **Honorable Mention at the international stage** (awarded to the top 4% of 6,000+ projects). Interactive pages: [international stage (EN)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/en/) · [first stage (PT)](https://yushipy.github.io/TouringPolygons/apps/siicusp34/)
 - 🧑‍🏫 Former **Nonlinear Optimization** teaching assistant; **102 hours** of volunteer mathematics tutoring.
 - 📍 São Paulo, Brazil.
 
